@@ -1,0 +1,18 @@
+{
+  "ledger": {
+    "kind": "revenue",
+    "date": "invoice_date",
+    "quantity": "quantity",
+    "price": "unit_price",
+    "budget_line": "sku",
+    "counterparty": "customer",
+    "unit": "region",
+    "freq": "M",
+    "txn_id": "line_id",
+    "invoice": "invoice_no",
+    "currency": "EUR ",
+    "dataset": "WHOLESALE"
+  },
+  "prior": "last_year",
+  "growth": 0.05
+}

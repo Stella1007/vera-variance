@@ -1,0 +1,25 @@
+{
+  "ledger": {
+    "kind": "expense",
+    "date": "posting_date",
+    "amount": "amount",
+    "budget_line": "gl_account",
+    "counterparty": "supplier",
+    "unit": "department",
+    "freq": "Y",
+    "txn_id": "posting_id",
+    "doc": "document_no",
+    "invoice": "invoice_no",
+    "invoice_date": "invoice_date",
+    "description": "description",
+    "currency": "$",
+    "dataset": "CITY"
+  },
+  "budget": {
+    "budget_line": "gl_account",
+    "amount": "budget",
+    "unit": "department",
+    "period": "fiscal_year"
+  },
+  "prior": "previous"
+}
