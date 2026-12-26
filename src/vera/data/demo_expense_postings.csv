@@ -1,0 +1,546 @@
+posting_id,posting_date,department,gl_account,supplier,document_no,invoice_no,invoice_date,description,amount
+GL00193,2023-01-01,Public Works,Utilities,Gas & Light Co,D100193,INV-GAS-00193,2023-01-01,Vendor payment,12309.25
+GL00217,2023-01-02,Public Works,Maintenance,Clean Sweep Services,D100217,INV-CLE-00217,2023-01-02,Vendor payment,7404.97
+GL00073,2023-01-04,Parks,Equipment,Riverside Fleet Services,D100073,INV-RIV-00073,2023-01-04,Vendor payment,2532.49
+GL00097,2023-01-04,Libraries,Utilities,Northside Power Co,D100097,INV-NOR-00097,2023-01-04,Vendor payment,10724.39
+GL00265,2023-01-04,Public Works,Supplies,Metro Office Supply,D100265,INV-MET-00265,2023-01-04,Vendor payment,1606.29
+GL00145,2023-01-05,Libraries,Professional Services,Archive Consulting,D100145,INV-ARC-00145,2023-01-05,Vendor payment,5597.14
+GL00229,2023-01-05,Public Works,Equipment,Allied Tools,D100229,INV-ALL-00229,2023-01-05,Vendor payment,5735.35
+GL00037,2023-01-08,Parks,Maintenance,Riverside Fleet Services,D100037,INV-RIV-00037,2023-01-08,Vendor payment,4578.61
+GL00253,2023-01-08,Public Works,Supplies,Field Gear Inc,D100253,INV-FIE-00253,2023-01-08,Vendor payment,1106.53
+GL00121,2023-01-11,Libraries,Supplies,Metro Office Supply,D100121,INV-MET-00121,2023-01-11,Vendor payment,1330.69
+GL00133,2023-01-11,Libraries,Supplies,Bookbinders Co,D100133,INV-BOO-00133,2023-01-11,Vendor payment,1126.98
+GL00181,2023-01-11,Public Works,Utilities,Northside Power Co,D100181,INV-NOR-00181,2023-01-11,Vendor payment,8415.93
+GL00109,2023-01-12,Libraries,Utilities,City Water Authority,D100109,INV-CIT-00109,2023-01-12,Vendor payment,8611.73
+GL00001,2023-01-13,Parks,Utilities,Northside Power Co,D100001,INV-NOR-00001,2023-01-13,Vendor payment,10063.15
+GL00025,2023-01-13,Parks,Maintenance,Greenway Landscaping,D100025,INV-GRE-00025,2023-01-13,Vendor payment,7032.34
+GL00061,2023-01-16,Parks,Supplies,Field Gear Inc,D100061,INV-FIE-00061,2023-01-16,Vendor payment,1939.03
+GL00169,2023-01-18,Libraries,Maintenance,Clean Sweep Services,D100169,INV-CLE-00169,2023-01-18,Vendor payment,6677.27
+GL00049,2023-01-20,Parks,Supplies,Metro Office Supply,D100049,INV-MET-00049,2023-01-20,Vendor payment,1305.09
+GL00085,2023-01-22,Parks,Equipment,Allied Tools,D100085,INV-ALL-00085,2023-01-22,Vendor payment,5031.95
+GL00157,2023-01-24,Libraries,Professional Services,Data Systems LLC,D100157,INV-DAT-00157,2023-01-24,Vendor payment,6237.78
+GL00241,2023-01-24,Public Works,Equipment,Heavy Machinery Rental,D100241,INV-HEA-00241,2023-01-24,Vendor payment,2879.48
+GL00013,2023-01-26,Parks,Utilities,City Water Authority,D100013,INV-CIT-00013,2023-01-26,Vendor payment,11905.41
+GL00205,2023-01-26,Public Works,Maintenance,Keystone Paving,D100205,INV-KEY-00205,2023-01-26,Vendor payment,7142.27
+GL00002,2023-02-01,Parks,Utilities,Northside Power Co,D100002,INV-NOR-00002,2023-02-01,Vendor payment,9790.26
+GL00110,2023-02-01,Libraries,Utilities,City Water Authority,D100110,INV-CIT-00110,2023-02-01,Vendor payment,8780.83
+GL00122,2023-02-02,Libraries,Supplies,Metro Office Supply,D100122,INV-MET-00122,2023-02-02,Vendor payment,1331.64
+GL00266,2023-02-02,Public Works,Supplies,Metro Office Supply,D100266,INV-MET-00266,2023-02-02,Vendor payment,1903.87
+GL00254,2023-02-03,Public Works,Supplies,Field Gear Inc,D100254,INV-FIE-00254,2023-02-03,Vendor payment,984.38
+GL00038,2023-02-04,Parks,Maintenance,Riverside Fleet Services,D100038,INV-RIV-00038,2023-02-04,Vendor payment,5129.06
+GL00146,2023-02-07,Libraries,Professional Services,Archive Consulting,D100146,INV-ARC-00146,2023-02-07,Vendor payment,5158.43
+GL00074,2023-02-08,Parks,Equipment,Riverside Fleet Services,D100074,INV-RIV-00074,2023-02-08,Vendor payment,2203.96
+GL00158,2023-02-09,Libraries,Professional Services,Data Systems LLC,D100158,INV-DAT-00158,2023-02-09,Vendor payment,7162.17
+GL00050,2023-02-11,Parks,Supplies,Metro Office Supply,D100050,INV-MET-00050,2023-02-11,Vendor payment,1286.69
+GL00218,2023-02-11,Public Works,Maintenance,Clean Sweep Services,D100218,INV-CLE-00218,2023-02-11,Vendor payment,6356.23
+GL00206,2023-02-13,Public Works,Maintenance,Keystone Paving,D100206,INV-KEY-00206,2023-02-13,Vendor payment,7403.88
+GL00026,2023-02-18,Parks,Maintenance,Greenway Landscaping,D100026,INV-GRE-00026,2023-02-18,Vendor payment,7122.52
+GL00134,2023-02-18,Libraries,Supplies,Bookbinders Co,D100134,INV-BOO-00134,2023-02-18,Vendor payment,1164.22
+GL00170,2023-02-20,Libraries,Maintenance,Clean Sweep Services,D100170,INV-CLE-00170,2023-02-20,Vendor payment,5856.64
+GL00194,2023-02-20,Public Works,Utilities,Gas & Light Co,D100194,INV-GAS-00194,2023-02-20,Vendor payment,12517.29
+GL00062,2023-02-21,Parks,Supplies,Field Gear Inc,D100062,INV-FIE-00062,2023-02-21,Vendor payment,1828.82
+GL00086,2023-02-22,Parks,Equipment,Allied Tools,D100086,INV-ALL-00086,2023-02-22,Vendor payment,4930.34
+GL00014,2023-02-23,Parks,Utilities,City Water Authority,D100014,INV-CIT-00014,2023-02-23,Vendor payment,11914.24
+GL00230,2023-02-24,Public Works,Equipment,Allied Tools,D100230,INV-ALL-00230,2023-02-24,Vendor payment,5765.87
+GL00242,2023-02-24,Public Works,Equipment,Heavy Machinery Rental,D100242,INV-HEA-00242,2023-02-24,Vendor payment,3056.39
+GL00098,2023-02-26,Libraries,Utilities,Northside Power Co,D100098,INV-NOR-00098,2023-02-26,Vendor payment,11641.07
+GL00182,2023-02-27,Public Works,Utilities,Northside Power Co,D100182,INV-NOR-00182,2023-02-27,Vendor payment,9944.22
+GL00183,2023-03-03,Public Works,Utilities,Northside Power Co,D100183,INV-NOR-00183,2023-03-03,Vendor payment,9915.93
+GL00087,2023-03-04,Parks,Equipment,Allied Tools,D100087,INV-ALL-00087,2023-03-04,Vendor payment,4861.73
+GL00075,2023-03-06,Parks,Equipment,Riverside Fleet Services,D100075,INV-RIV-00075,2023-03-06,Vendor payment,2604.95
+GL00039,2023-03-07,Parks,Maintenance,Riverside Fleet Services,D100039,INV-RIV-00039,2023-03-07,Vendor payment,4562.31
+GL00195,2023-03-07,Public Works,Utilities,Gas & Light Co,D100195,INV-GAS-00195,2023-03-07,Vendor payment,13243.96
+GL00231,2023-03-10,Public Works,Equipment,Allied Tools,D100231,INV-ALL-00231,2023-03-10,Vendor payment,5583.34
+GL00051,2023-03-12,Parks,Supplies,Metro Office Supply,D100051,INV-MET-00051,2023-03-12,Vendor payment,1138.8
+GL00099,2023-03-12,Libraries,Utilities,Northside Power Co,D100099,INV-NOR-00099,2023-03-12,Vendor payment,11123.24
+GL00255,2023-03-12,Public Works,Supplies,Field Gear Inc,D100255,INV-FIE-00255,2023-03-12,Vendor payment,1042.06
+GL00015,2023-03-13,Parks,Utilities,City Water Authority,D100015,INV-CIT-00015,2023-03-13,Vendor payment,12867.38
+GL00135,2023-03-13,Libraries,Supplies,Bookbinders Co,D100135,INV-BOO-00135,2023-03-13,Vendor payment,1118.22
+GL00207,2023-03-13,Public Works,Maintenance,Keystone Paving,D100207,INV-KEY-00207,2023-03-13,Vendor payment,6976.23
+GL00027,2023-03-16,Parks,Maintenance,Greenway Landscaping,D100027,INV-GRE-00027,2023-03-16,Vendor payment,7379.43
+GL00147,2023-03-17,Libraries,Professional Services,Archive Consulting,D100147,INV-ARC-00147,2023-03-17,Vendor payment,5474.02
+GL00267,2023-03-18,Public Works,Supplies,Metro Office Supply,D100267,INV-MET-00267,2023-03-18,Vendor payment,1617.93
+GL00003,2023-03-22,Parks,Utilities,Northside Power Co,D100003,INV-NOR-00003,2023-03-22,Vendor payment,8513.04
+GL00063,2023-03-23,Parks,Supplies,Field Gear Inc,D100063,INV-FIE-00063,2023-03-23,Vendor payment,1978.88
+GL00171,2023-03-23,Libraries,Maintenance,Clean Sweep Services,D100171,INV-CLE-00171,2023-03-23,Vendor payment,6307.22
+GL00123,2023-03-25,Libraries,Supplies,Metro Office Supply,D100123,INV-MET-00123,2023-03-25,Vendor payment,1414.44
+GL00159,2023-03-25,Libraries,Professional Services,Data Systems LLC,D100159,INV-DAT-00159,2023-03-25,Vendor payment,6756.02
+GL00111,2023-03-26,Libraries,Utilities,City Water Authority,D100111,INV-CIT-00111,2023-03-26,Vendor payment,9410.52
+GL00219,2023-03-27,Public Works,Maintenance,Clean Sweep Services,D100219,INV-CLE-00219,2023-03-27,Vendor payment,6072.81
+GL00243,2023-03-27,Public Works,Equipment,Heavy Machinery Rental,D100243,INV-HEA-00243,2023-03-27,Vendor payment,2882.77
+GL00016,2023-04-03,Parks,Utilities,City Water Authority,D100016,INV-CIT-00016,2023-04-03,Vendor payment,12487.51
+GL00148,2023-04-03,Libraries,Professional Services,Archive Consulting,D100148,INV-ARC-00148,2023-04-03,Vendor payment,5599.49
+GL00160,2023-04-04,Libraries,Professional Services,Data Systems LLC,D100160,INV-DAT-00160,2023-04-04,Vendor payment,6670.99
+GL00232,2023-04-04,Public Works,Equipment,Allied Tools,D100232,INV-ALL-00232,2023-04-04,Vendor payment,5695.72
+GL00112,2023-04-06,Libraries,Utilities,City Water Authority,D100112,INV-CIT-00112,2023-04-06,Vendor payment,8972.76
+GL00028,2023-04-12,Parks,Maintenance,Greenway Landscaping,D100028,INV-GRE-00028,2023-04-12,Vendor payment,7073.12
+GL00064,2023-04-12,Parks,Supplies,Field Gear Inc,D100064,INV-FIE-00064,2023-04-12,Vendor payment,2065.27
+GL00220,2023-04-14,Public Works,Maintenance,Clean Sweep Services,D100220,INV-CLE-00220,2023-04-14,Vendor payment,7197.72
+GL00040,2023-04-15,Parks,Maintenance,Riverside Fleet Services,D100040,INV-RIV-00040,2023-04-15,Vendor payment,4781.08
+GL00088,2023-04-17,Parks,Equipment,Allied Tools,D100088,INV-ALL-00088,2023-04-17,Vendor payment,5487.31
+GL00100,2023-04-18,Libraries,Utilities,Northside Power Co,D100100,INV-NOR-00100,2023-04-18,Vendor payment,10647.28
+GL00136,2023-04-18,Libraries,Supplies,Bookbinders Co,D100136,INV-BOO-00136,2023-04-18,Vendor payment,1229.57
+GL00172,2023-04-19,Libraries,Maintenance,Clean Sweep Services,D100172,INV-CLE-00172,2023-04-19,Vendor payment,5147.84
+GL00184,2023-04-21,Public Works,Utilities,Northside Power Co,D100184,INV-NOR-00184,2023-04-21,Vendor payment,9447.41
+GL00244,2023-04-21,Public Works,Equipment,Heavy Machinery Rental,D100244,INV-HEA-00244,2023-04-21,Vendor payment,2882.88
+GL00256,2023-04-22,Public Works,Supplies,Field Gear Inc,D100256,INV-FIE-00256,2023-04-22,Vendor payment,1118.26
+GL00124,2023-04-24,Libraries,Supplies,Metro Office Supply,D100124,INV-MET-00124,2023-04-24,Vendor payment,1179.73
+GL00004,2023-04-25,Parks,Utilities,Northside Power Co,D100004,INV-NOR-00004,2023-04-25,Vendor payment,9871.92
+GL00196,2023-04-25,Public Works,Utilities,Gas & Light Co,D100196,INV-GAS-00196,2023-04-25,Vendor payment,12397.41
+GL00208,2023-04-25,Public Works,Maintenance,Keystone Paving,D100208,INV-KEY-00208,2023-04-25,Vendor payment,8356.64
+GL00268,2023-04-26,Public Works,Supplies,Metro Office Supply,D100268,INV-MET-00268,2023-04-26,Vendor payment,1572.76
+GL00052,2023-04-27,Parks,Supplies,Metro Office Supply,D100052,INV-MET-00052,2023-04-27,Vendor payment,1237.39
+GL00076,2023-04-27,Parks,Equipment,Riverside Fleet Services,D100076,INV-RIV-00076,2023-04-27,Vendor payment,2407.33
+GL00197,2023-05-01,Public Works,Utilities,Gas & Light Co,D100197,INV-GAS-00197,2023-05-01,Vendor payment,12402.03
+GL00269,2023-05-02,Public Works,Supplies,Metro Office Supply,D100269,INV-MET-00269,2023-05-02,Vendor payment,1651.2
+GL00053,2023-05-03,Parks,Supplies,Metro Office Supply,D100053,INV-MET-00053,2023-05-03,Vendor payment,1193.96
+GL00209,2023-05-04,Public Works,Maintenance,Keystone Paving,D100209,INV-KEY-00209,2023-05-04,Vendor payment,7290.98
+GL00149,2023-05-06,Libraries,Professional Services,Archive Consulting,D100149,INV-ARC-00149,2023-05-06,Vendor payment,5654.7
+GL00185,2023-05-06,Public Works,Utilities,Northside Power Co,D100185,INV-NOR-00185,2023-05-06,Vendor payment,9507.31
+GL00173,2023-05-07,Libraries,Maintenance,Clean Sweep Services,D100173,INV-CLE-00173,2023-05-07,Vendor payment,6112.99
+GL00233,2023-05-07,Public Works,Equipment,Allied Tools,D100233,INV-ALL-00233,2023-05-07,Vendor payment,4951.24
+GL00005,2023-05-08,Parks,Utilities,Northside Power Co,D100005,INV-NOR-00005,2023-05-08,Vendor payment,9968.23
+GL00113,2023-05-09,Libraries,Utilities,City Water Authority,D100113,INV-CIT-00113,2023-05-09,Vendor payment,8477.57
+GL00257,2023-05-13,Public Works,Supplies,Field Gear Inc,D100257,INV-FIE-00257,2023-05-13,Vendor payment,1067.82
+GL00221,2023-05-16,Public Works,Maintenance,Clean Sweep Services,D100221,INV-CLE-00221,2023-05-16,Vendor payment,6976.81
+GL00017,2023-05-17,Parks,Utilities,City Water Authority,D100017,INV-CIT-00017,2023-05-17,Vendor payment,11945.18
+GL00089,2023-05-17,Parks,Equipment,Allied Tools,D100089,INV-ALL-00089,2023-05-17,Vendor payment,4915.99
+GL00161,2023-05-18,Libraries,Professional Services,Data Systems LLC,D100161,INV-DAT-00161,2023-05-18,Vendor payment,6707.86
+GL00101,2023-05-19,Libraries,Utilities,Northside Power Co,D100101,INV-NOR-00101,2023-05-19,Vendor payment,11447.03
+GL00137,2023-05-19,Libraries,Supplies,Bookbinders Co,D100137,INV-BOO-00137,2023-05-19,Vendor payment,1264.58
+GL00245,2023-05-19,Public Works,Equipment,Heavy Machinery Rental,D100245,INV-HEA-00245,2023-05-19,Vendor payment,3302.14
+GL00029,2023-05-23,Parks,Maintenance,Greenway Landscaping,D100029,INV-GRE-00029,2023-05-23,Vendor payment,7237.59
+GL00125,2023-05-23,Libraries,Supplies,Metro Office Supply,D100125,INV-MET-00125,2023-05-23,Vendor payment,1141.88
+GL00065,2023-05-24,Parks,Supplies,Field Gear Inc,D100065,INV-FIE-00065,2023-05-24,Vendor payment,1970.93
+GL00077,2023-05-25,Parks,Equipment,Riverside Fleet Services,D100077,INV-RIV-00077,2023-05-25,Vendor payment,2377.45
+GL00041,2023-05-27,Parks,Maintenance,Riverside Fleet Services,D100041,INV-RIV-00041,2023-05-27,Vendor payment,4647.2
+GL00210,2023-06-02,Public Works,Maintenance,Keystone Paving,D100210,INV-KEY-00210,2023-06-02,Vendor payment,6954.78
+GL00030,2023-06-03,Parks,Maintenance,Greenway Landscaping,D100030,INV-GRE-00030,2023-06-03,Vendor payment,7844.19
+GL00162,2023-06-03,Libraries,Professional Services,Data Systems LLC,D100162,INV-DAT-00162,2023-06-03,Vendor payment,6918.03
+GL00186,2023-06-05,Public Works,Utilities,Northside Power Co,D100186,INV-NOR-00186,2023-06-05,Vendor payment,9271.23
+GL00234,2023-06-07,Public Works,Equipment,Allied Tools,D100234,INV-ALL-00234,2023-06-07,Vendor payment,5857.46
+GL00126,2023-06-09,Libraries,Supplies,Metro Office Supply,D100126,INV-MET-00126,2023-06-09,Vendor payment,1188.98
+GL00090,2023-06-11,Parks,Equipment,Allied Tools,D100090,INV-ALL-00090,2023-06-11,Vendor payment,4628.78
+GL00102,2023-06-12,Libraries,Utilities,Northside Power Co,D100102,INV-NOR-00102,2023-06-12,Vendor payment,11043.8
+GL00006,2023-06-14,Parks,Utilities,Northside Power Co,D100006,INV-NOR-00006,2023-06-14,Vendor payment,9620.91
+GL00054,2023-06-15,Parks,Supplies,Metro Office Supply,D100054,INV-MET-00054,2023-06-15,Vendor payment,1441.89
+GL00174,2023-06-15,Libraries,Maintenance,Clean Sweep Services,D100174,INV-CLE-00174,2023-06-15,Vendor payment,6051.97
+GL00114,2023-06-16,Libraries,Utilities,City Water Authority,D100114,INV-CIT-00114,2023-06-16,Vendor payment,9283.23
+GL00066,2023-06-17,Parks,Supplies,Field Gear Inc,D100066,INV-FIE-00066,2023-06-17,Vendor payment,1880.39
+GL00042,2023-06-18,Parks,Maintenance,Riverside Fleet Services,D100042,INV-RIV-00042,2023-06-18,Vendor payment,4378.33
+GL00150,2023-06-18,Libraries,Professional Services,Archive Consulting,D100150,INV-ARC-00150,2023-06-18,Vendor payment,6030.91
+GL00246,2023-06-19,Public Works,Equipment,Heavy Machinery Rental,D100246,INV-HEA-00246,2023-06-19,Vendor payment,3296.72
+GL00258,2023-06-19,Public Works,Supplies,Field Gear Inc,D100258,INV-FIE-00258,2023-06-19,Vendor payment,1106.13
+GL00270,2023-06-20,Public Works,Supplies,Metro Office Supply,D100270,INV-MET-00270,2023-06-20,Vendor payment,1597.92
+GL00198,2023-06-21,Public Works,Utilities,Gas & Light Co,D100198,INV-GAS-00198,2023-06-21,Vendor payment,11422.0
+GL00138,2023-06-22,Libraries,Supplies,Bookbinders Co,D100138,INV-BOO-00138,2023-06-22,Vendor payment,1186.33
+GL00018,2023-06-24,Parks,Utilities,City Water Authority,D100018,INV-CIT-00018,2023-06-24,Vendor payment,13372.38
+GL00222,2023-06-24,Public Works,Maintenance,Clean Sweep Services,D100222,INV-CLE-00222,2023-06-24,Vendor payment,6256.95
+GL00078,2023-06-25,Parks,Equipment,Riverside Fleet Services,D100078,INV-RIV-00078,2023-06-25,Vendor payment,2279.5
+GL00031,2023-07-01,Parks,Maintenance,Greenway Landscaping,D100031,INV-GRE-00031,2023-07-01,Vendor payment,6764.23
+GL00055,2023-07-02,Parks,Supplies,Metro Office Supply,D100055,INV-MET-00055,2023-07-02,Vendor payment,1198.85
+GL00019,2023-07-03,Parks,Utilities,City Water Authority,D100019,INV-CIT-00019,2023-07-03,Vendor payment,12414.96
+GL00067,2023-07-03,Parks,Supplies,Field Gear Inc,D100067,INV-FIE-00067,2023-07-03,Vendor payment,1934.45
+GL00115,2023-07-03,Libraries,Utilities,City Water Authority,D100115,INV-CIT-00115,2023-07-03,Vendor payment,9292.66
+GL00211,2023-07-03,Public Works,Maintenance,Keystone Paving,D100211,INV-KEY-00211,2023-07-03,Vendor payment,7547.91
+GL00127,2023-07-04,Libraries,Supplies,Metro Office Supply,D100127,INV-MET-00127,2023-07-04,Vendor payment,1262.7
+GL00223,2023-07-05,Public Works,Maintenance,Clean Sweep Services,D100223,INV-CLE-00223,2023-07-05,Vendor payment,6390.2
+GL00259,2023-07-06,Public Works,Supplies,Field Gear Inc,D100259,INV-FIE-00259,2023-07-06,Vendor payment,1015.56
+GL00175,2023-07-08,Libraries,Maintenance,Clean Sweep Services,D100175,INV-CLE-00175,2023-07-08,Vendor payment,5645.05
+GL00139,2023-07-09,Libraries,Supplies,Bookbinders Co,D100139,INV-BOO-00139,2023-07-09,Vendor payment,1162.31
+GL00151,2023-07-09,Libraries,Professional Services,Archive Consulting,D100151,INV-ARC-00151,2023-07-09,Vendor payment,5620.02
+GL00187,2023-07-09,Public Works,Utilities,Northside Power Co,D100187,INV-NOR-00187,2023-07-09,Vendor payment,9415.81
+GL00247,2023-07-09,Public Works,Equipment,Heavy Machinery Rental,D100247,INV-HEA-00247,2023-07-09,Vendor payment,3002.37
+GL00199,2023-07-10,Public Works,Utilities,Gas & Light Co,D100199,INV-GAS-00199,2023-07-10,Vendor payment,12391.35
+GL00091,2023-07-13,Parks,Equipment,Allied Tools,D100091,INV-ALL-00091,2023-07-13,Vendor payment,4790.32
+GL00235,2023-07-20,Public Works,Equipment,Allied Tools,D100235,INV-ALL-00235,2023-07-20,Vendor payment,5805.54
+GL00079,2023-07-23,Parks,Equipment,Riverside Fleet Services,D100079,INV-RIV-00079,2023-07-23,Vendor payment,2581.52
+GL00163,2023-07-23,Libraries,Professional Services,Data Systems LLC,D100163,INV-DAT-00163,2023-07-23,Vendor payment,6779.61
+GL00103,2023-07-25,Libraries,Utilities,Northside Power Co,D100103,INV-NOR-00103,2023-07-25,Vendor payment,10422.3
+GL00271,2023-07-26,Public Works,Supplies,Metro Office Supply,D100271,INV-MET-00271,2023-07-26,Vendor payment,1734.46
+GL00007,2023-07-27,Parks,Utilities,Northside Power Co,D100007,INV-NOR-00007,2023-07-27,Vendor payment,9336.14
+GL00043,2023-07-27,Parks,Maintenance,Riverside Fleet Services,D100043,INV-RIV-00043,2023-07-27,Vendor payment,4677.76
+GL00116,2023-08-01,Libraries,Utilities,City Water Authority,D100116,INV-CIT-00116,2023-08-01,Vendor payment,9058.93
+GL00020,2023-08-02,Parks,Utilities,City Water Authority,D100020,INV-CIT-00020,2023-08-02,Vendor payment,11913.08
+GL00272,2023-08-03,Public Works,Supplies,Metro Office Supply,D100272,INV-MET-00272,2023-08-03,Vendor payment,1743.69
+GL00248,2023-08-05,Public Works,Equipment,Heavy Machinery Rental,D100248,INV-HEA-00248,2023-08-05,Vendor payment,3064.61
+GL00092,2023-08-06,Parks,Equipment,Allied Tools,D100092,INV-ALL-00092,2023-08-06,Vendor payment,4829.46
+GL00176,2023-08-08,Libraries,Maintenance,Clean Sweep Services,D100176,INV-CLE-00176,2023-08-08,Vendor payment,5957.77
+GL00164,2023-08-09,Libraries,Professional Services,Data Systems LLC,D100164,INV-DAT-00164,2023-08-09,Vendor payment,6900.84
+GL00212,2023-08-09,Public Works,Maintenance,Keystone Paving,D100212,INV-KEY-00212,2023-08-09,Vendor payment,6928.96
+GL00152,2023-08-11,Libraries,Professional Services,Archive Consulting,D100152,INV-ARC-00152,2023-08-11,Vendor payment,5398.39
+GL00044,2023-08-12,Parks,Maintenance,Riverside Fleet Services,D100044,INV-RIV-00044,2023-08-12,Vendor payment,5020.24
+GL00080,2023-08-12,Parks,Equipment,Riverside Fleet Services,D100080,INV-RIV-00080,2023-08-12,Vendor payment,2409.44
+GL00260,2023-08-12,Public Works,Supplies,Field Gear Inc,D100260,INV-FIE-00260,2023-08-12,Vendor payment,1146.34
+GL00236,2023-08-14,Public Works,Equipment,Allied Tools,D100236,INV-ALL-00236,2023-08-14,Vendor payment,5022.05
+GL00056,2023-08-16,Parks,Supplies,Metro Office Supply,D100056,INV-MET-00056,2023-08-16,Vendor payment,1275.83
+GL00008,2023-08-19,Parks,Utilities,Northside Power Co,D100008,INV-NOR-00008,2023-08-19,Vendor payment,10551.4
+GL00032,2023-08-19,Parks,Maintenance,Greenway Landscaping,D100032,INV-GRE-00032,2023-08-19,Vendor payment,7613.13
+GL00224,2023-08-19,Public Works,Maintenance,Clean Sweep Services,D100224,INV-CLE-00224,2023-08-19,Vendor payment,6505.82
+GL00068,2023-08-20,Parks,Supplies,Field Gear Inc,D100068,INV-FIE-00068,2023-08-20,Vendor payment,1820.4
+GL00104,2023-08-20,Libraries,Utilities,Northside Power Co,D100104,INV-NOR-00104,2023-08-20,Vendor payment,12068.22
+GL00188,2023-08-20,Public Works,Utilities,Northside Power Co,D100188,INV-NOR-00188,2023-08-20,Vendor payment,9703.37
+GL00200,2023-08-20,Public Works,Utilities,Gas & Light Co,D100200,INV-GAS-00200,2023-08-20,Vendor payment,13252.65
+GL00128,2023-08-22,Libraries,Supplies,Metro Office Supply,D100128,INV-MET-00128,2023-08-22,Vendor payment,1144.96
+GL00140,2023-08-24,Libraries,Supplies,Bookbinders Co,D100140,INV-BOO-00140,2023-08-24,Vendor payment,1248.67
+GL00273,2023-09-01,Public Works,Supplies,Metro Office Supply,D100273,INV-MET-00273,2023-09-01,Vendor payment,1668.47
+GL00033,2023-09-03,Parks,Maintenance,Greenway Landscaping,D100033,INV-GRE-00033,2023-09-03,Vendor payment,6498.13
+GL00021,2023-09-07,Parks,Utilities,City Water Authority,D100021,INV-CIT-00021,2023-09-07,Vendor payment,12277.49
+GL00201,2023-09-07,Public Works,Utilities,Gas & Light Co,D100201,INV-GAS-00201,2023-09-07,Vendor payment,11999.76
+GL00213,2023-09-07,Public Works,Maintenance,Keystone Paving,D100213,INV-KEY-00213,2023-09-07,Vendor payment,7995.71
+GL00261,2023-09-07,Public Works,Supplies,Field Gear Inc,D100261,INV-FIE-00261,2023-09-07,Vendor payment,1123.08
+GL00141,2023-09-10,Libraries,Supplies,Bookbinders Co,D100141,INV-BOO-00141,2023-09-10,Vendor payment,1177.47
+GL00189,2023-09-10,Public Works,Utilities,Northside Power Co,D100189,INV-NOR-00189,2023-09-10,Vendor payment,9352.32
+GL00249,2023-09-11,Public Works,Equipment,Heavy Machinery Rental,D100249,INV-HEA-00249,2023-09-11,Vendor payment,3017.76
+GL00129,2023-09-12,Libraries,Supplies,Metro Office Supply,D100129,INV-MET-00129,2023-09-12,Vendor payment,1113.38
+GL00009,2023-09-14,Parks,Utilities,Northside Power Co,D100009,INV-NOR-00009,2023-09-14,Vendor payment,9432.41
+GL00093,2023-09-17,Parks,Equipment,Allied Tools,D100093,INV-ALL-00093,2023-09-17,Vendor payment,4719.78
+GL00177,2023-09-18,Libraries,Maintenance,Clean Sweep Services,D100177,INV-CLE-00177,2023-09-18,Vendor payment,6466.77
+GL00105,2023-09-19,Libraries,Utilities,Northside Power Co,D100105,INV-NOR-00105,2023-09-19,Vendor payment,10805.09
+GL00081,2023-09-20,Parks,Equipment,Riverside Fleet Services,D100081,INV-RIV-00081,2023-09-20,Vendor payment,2304.51
+GL00153,2023-09-20,Libraries,Professional Services,Archive Consulting,D100153,INV-ARC-00153,2023-09-20,Vendor payment,5000.29
+GL00225,2023-09-22,Public Works,Maintenance,Clean Sweep Services,D100225,INV-CLE-00225,2023-09-22,Vendor payment,6671.76
+GL00237,2023-09-22,Public Works,Equipment,Allied Tools,D100237,INV-ALL-00237,2023-09-22,Vendor payment,5442.06
+GL00117,2023-09-24,Libraries,Utilities,City Water Authority,D100117,INV-CIT-00117,2023-09-24,Vendor payment,9190.08
+GL00165,2023-09-24,Libraries,Professional Services,Data Systems LLC,D100165,INV-DAT-00165,2023-09-24,Vendor payment,6423.23
+GL00057,2023-09-25,Parks,Supplies,Metro Office Supply,D100057,INV-MET-00057,2023-09-25,Vendor payment,1298.03
+GL00069,2023-09-25,Parks,Supplies,Field Gear Inc,D100069,INV-FIE-00069,2023-09-25,Vendor payment,1991.14
+GL00045,2023-09-27,Parks,Maintenance,Riverside Fleet Services,D100045,INV-RIV-00045,2023-09-27,Vendor payment,4868.06
+GL00010,2023-10-01,Parks,Utilities,Northside Power Co,D100010,INV-NOR-00010,2023-10-01,Vendor payment,10440.24
+GL00142,2023-10-01,Libraries,Supplies,Bookbinders Co,D100142,INV-BOO-00142,2023-10-01,Vendor payment,1259.53
+GL00238,2023-10-02,Public Works,Equipment,Allied Tools,D100238,INV-ALL-00238,2023-10-02,Vendor payment,5781.42
+GL00094,2023-10-04,Parks,Equipment,Allied Tools,D100094,INV-ALL-00094,2023-10-04,Vendor payment,4802.97
+GL00202,2023-10-04,Public Works,Utilities,Gas & Light Co,D100202,INV-GAS-00202,2023-10-04,Vendor payment,11573.41
+GL00022,2023-10-05,Parks,Utilities,City Water Authority,D100022,INV-CIT-00022,2023-10-05,Vendor payment,12355.99
+GL00166,2023-10-06,Libraries,Professional Services,Data Systems LLC,D100166,INV-DAT-00166,2023-10-06,Vendor payment,6201.02
+GL00154,2023-10-07,Libraries,Professional Services,Archive Consulting,D100154,INV-ARC-00154,2023-10-07,Vendor payment,5400.42
+GL00226,2023-10-08,Public Works,Maintenance,Clean Sweep Services,D100226,INV-CLE-00226,2023-10-08,Vendor payment,6469.44
+GL00070,2023-10-10,Parks,Supplies,Field Gear Inc,D100070,INV-FIE-00070,2023-10-10,Vendor payment,2049.79
+GL00190,2023-10-12,Public Works,Utilities,Northside Power Co,D100190,INV-NOR-00190,2023-10-12,Vendor payment,9034.33
+GL00214,2023-10-13,Public Works,Maintenance,Keystone Paving,D100214,INV-KEY-00214,2023-10-13,Vendor payment,7901.14
+GL00058,2023-10-15,Parks,Supplies,Metro Office Supply,D100058,INV-MET-00058,2023-10-15,Vendor payment,1244.72
+GL00118,2023-10-15,Libraries,Utilities,City Water Authority,D100118,INV-CIT-00118,2023-10-15,Vendor payment,9267.57
+GL00034,2023-10-18,Parks,Maintenance,Greenway Landscaping,D100034,INV-GRE-00034,2023-10-18,Vendor payment,7280.67
+GL00106,2023-10-22,Libraries,Utilities,Northside Power Co,D100106,INV-NOR-00106,2023-10-22,Vendor payment,11116.34
+GL00130,2023-10-22,Libraries,Supplies,Metro Office Supply,D100130,INV-MET-00130,2023-10-22,Vendor payment,1267.01
+GL00262,2023-10-23,Public Works,Supplies,Field Gear Inc,D100262,INV-FIE-00262,2023-10-23,Vendor payment,1184.25
+GL00046,2023-10-24,Parks,Maintenance,Riverside Fleet Services,D100046,INV-RIV-00046,2023-10-24,Vendor payment,4872.53
+GL00082,2023-10-25,Parks,Equipment,Riverside Fleet Services,D100082,INV-RIV-00082,2023-10-25,Vendor payment,2238.49
+GL00178,2023-10-25,Libraries,Maintenance,Clean Sweep Services,D100178,INV-CLE-00178,2023-10-25,Vendor payment,6019.82
+GL00250,2023-10-25,Public Works,Equipment,Heavy Machinery Rental,D100250,INV-HEA-00250,2023-10-25,Vendor payment,2857.25
+GL00274,2023-10-26,Public Works,Supplies,Metro Office Supply,D100274,INV-MET-00274,2023-10-26,Vendor payment,1586.57
+GL00179,2023-11-02,Libraries,Maintenance,Clean Sweep Services,D100179,INV-CLE-00179,2023-11-02,Vendor payment,6600.4
+GL00203,2023-11-03,Public Works,Utilities,Gas & Light Co,D100203,INV-GAS-00203,2023-11-03,Vendor payment,13771.32
+GL00275,2023-11-04,Public Works,Supplies,Metro Office Supply,D100275,INV-MET-00275,2023-11-04,Vendor payment,1590.63
+GL00083,2023-11-05,Parks,Equipment,Riverside Fleet Services,D100083,INV-RIV-00083,2023-11-05,Vendor payment,2606.19
+GL00095,2023-11-05,Parks,Equipment,Allied Tools,D100095,INV-ALL-00095,2023-11-05,Vendor payment,5470.91
+GL00143,2023-11-05,Libraries,Supplies,Bookbinders Co,D100143,INV-BOO-00143,2023-11-05,Vendor payment,1393.56
+GL00119,2023-11-06,Libraries,Utilities,City Water Authority,D100119,INV-CIT-00119,2023-11-06,Vendor payment,8532.66
+GL00215,2023-11-08,Public Works,Maintenance,Keystone Paving,D100215,INV-KEY-00215,2023-11-08,Vendor payment,8113.97
+GL00071,2023-11-09,Parks,Supplies,Field Gear Inc,D100071,INV-FIE-00071,2023-11-09,Vendor payment,1754.48
+GL00191,2023-11-12,Public Works,Utilities,Northside Power Co,D100191,INV-NOR-00191,2023-11-12,Vendor payment,10332.5
+GL00263,2023-11-12,Public Works,Supplies,Field Gear Inc,D100263,INV-FIE-00263,2023-11-12,Vendor payment,1132.16
+GL00047,2023-11-13,Parks,Maintenance,Riverside Fleet Services,D100047,INV-RIV-00047,2023-11-13,Vendor payment,4586.51
+GL00227,2023-11-13,Public Works,Maintenance,Clean Sweep Services,D100227,INV-CLE-00227,2023-11-13,Vendor payment,6570.6
+GL00035,2023-11-14,Parks,Maintenance,Greenway Landscaping,D100035,INV-GRE-00035,2023-11-14,Vendor payment,7896.98
+GL00011,2023-11-15,Parks,Utilities,Northside Power Co,D100011,INV-NOR-00011,2023-11-15,Vendor payment,9560.0
+GL00023,2023-11-16,Parks,Utilities,City Water Authority,D100023,INV-CIT-00023,2023-11-16,Vendor payment,11812.7
+GL00155,2023-11-17,Libraries,Professional Services,Archive Consulting,D100155,INV-ARC-00155,2023-11-17,Vendor payment,5451.1
+GL00131,2023-11-21,Libraries,Supplies,Metro Office Supply,D100131,INV-MET-00131,2023-11-21,Vendor payment,1245.14
+GL00107,2023-11-23,Libraries,Utilities,Northside Power Co,D100107,INV-NOR-00107,2023-11-23,Vendor payment,10847.94
+GL00251,2023-11-23,Public Works,Equipment,Heavy Machinery Rental,D100251,INV-HEA-00251,2023-11-23,Vendor payment,2832.65
+GL00167,2023-11-24,Libraries,Professional Services,Data Systems LLC,D100167,INV-DAT-00167,2023-11-24,Vendor payment,6637.39
+GL00059,2023-11-27,Parks,Supplies,Metro Office Supply,D100059,INV-MET-00059,2023-11-27,Vendor payment,1314.45
+GL00239,2023-11-27,Public Works,Equipment,Allied Tools,D100239,INV-ALL-00239,2023-11-27,Vendor payment,6371.93
+GL00240,2023-12-02,Public Works,Equipment,Allied Tools,D100240,INV-ALL-00240,2023-12-02,Vendor payment,5310.47
+GL00156,2023-12-03,Libraries,Professional Services,Archive Consulting,D100156,INV-ARC-00156,2023-12-03,Vendor payment,5643.2
+GL00204,2023-12-04,Public Works,Utilities,Gas & Light Co,D100204,INV-GAS-00204,2023-12-04,Vendor payment,13030.52
+GL00060,2023-12-05,Parks,Supplies,Metro Office Supply,D100060,INV-MET-00060,2023-12-05,Vendor payment,1184.42
+GL00264,2023-12-06,Public Works,Supplies,Field Gear Inc,D100264,INV-FIE-00264,2023-12-06,Vendor payment,1067.4
+GL00012,2023-12-08,Parks,Utilities,Northside Power Co,D100012,INV-NOR-00012,2023-12-08,Vendor payment,9966.53
+GL00048,2023-12-09,Parks,Maintenance,Riverside Fleet Services,D100048,INV-RIV-00048,2023-12-09,Vendor payment,4679.48
+GL00168,2023-12-11,Libraries,Professional Services,Data Systems LLC,D100168,INV-DAT-00168,2023-12-11,Vendor payment,6181.11
+GL00084,2023-12-15,Parks,Equipment,Riverside Fleet Services,D100084,INV-RIV-00084,2023-12-15,Vendor payment,2561.06
+GL00192,2023-12-15,Public Works,Utilities,Northside Power Co,D100192,INV-NOR-00192,2023-12-15,Vendor payment,9423.3
+GL00228,2023-12-15,Public Works,Maintenance,Clean Sweep Services,D100228,INV-CLE-00228,2023-12-15,Vendor payment,6553.36
+GL00144,2023-12-16,Libraries,Supplies,Bookbinders Co,D100144,INV-BOO-00144,2023-12-16,Vendor payment,1301.64
+GL00096,2023-12-17,Parks,Equipment,Allied Tools,D100096,INV-ALL-00096,2023-12-17,Vendor payment,4965.42
+GL00120,2023-12-17,Libraries,Utilities,City Water Authority,D100120,INV-CIT-00120,2023-12-17,Vendor payment,8137.17
+GL00276,2023-12-18,Public Works,Supplies,Metro Office Supply,D100276,INV-MET-00276,2023-12-18,Vendor payment,1583.29
+GL00180,2023-12-22,Libraries,Maintenance,Clean Sweep Services,D100180,INV-CLE-00180,2023-12-22,Vendor payment,5882.76
+GL00132,2023-12-24,Libraries,Supplies,Metro Office Supply,D100132,INV-MET-00132,2023-12-24,Vendor payment,1200.05
+GL00216,2023-12-24,Public Works,Maintenance,Keystone Paving,D100216,INV-KEY-00216,2023-12-24,Vendor payment,7654.77
+GL00108,2023-12-25,Libraries,Utilities,Northside Power Co,D100108,INV-NOR-00108,2023-12-25,Vendor payment,11568.07
+GL00036,2023-12-26,Parks,Maintenance,Greenway Landscaping,D100036,INV-GRE-00036,2023-12-26,Vendor payment,7180.92
+GL00072,2023-12-26,Parks,Supplies,Field Gear Inc,D100072,INV-FIE-00072,2023-12-26,Vendor payment,1851.89
+GL00252,2023-12-26,Public Works,Equipment,Heavy Machinery Rental,D100252,INV-HEA-00252,2023-12-26,Vendor payment,3053.75
+GL00024,2023-12-27,Parks,Utilities,City Water Authority,D100024,INV-CIT-00024,2023-12-27,Vendor payment,12929.06
+GL00529,2024-01-02,Public Works,Supplies,Metro Office Supply,D100529,INV-MET-00529,2024-01-02,Vendor payment,1638.78
+GL00313,2024-01-04,Parks,Maintenance,Riverside Fleet Services,D100313,INV-RIV-00313,2024-01-04,Vendor payment,4398.11
+GL00289,2024-01-05,Parks,Utilities,City Water Authority,D100289,INV-CIT-00289,2024-01-05,Vendor payment,11750.17
+GL00349,2024-01-07,Parks,Equipment,Riverside Fleet Services,D100349,INV-RIV-00349,2024-01-07,Vendor payment,2133.89
+GL00445,2024-01-07,Public Works,Utilities,Northside Power Co,D100445,INV-NOR-00445,2024-01-07,Vendor payment,9198.48
+GL00385,2024-01-08,Libraries,Utilities,City Water Authority,D100385,INV-CIT-00385,2024-01-08,Vendor payment,9162.44
+GL00457,2024-01-09,Public Works,Utilities,Gas & Light Co,D100457,INV-GAS-00457,2024-01-09,Vendor payment,14218.85
+GL00373,2024-01-11,Libraries,Utilities,Northside Power Co,D100373,INV-NOR-00373,2024-01-11,Vendor payment,10184.97
+GL00361,2024-01-13,Parks,Equipment,Allied Tools,D100361,INV-ALL-00361,2024-01-13,Vendor payment,5101.79
+GL00433,2024-01-13,Libraries,Maintenance,Clean Sweep Services,D100433,INV-CLE-00433,2024-01-13,Vendor payment,6475.76
+GL00325,2024-01-14,Parks,Supplies,Metro Office Supply,D100325,INV-MET-00325,2024-01-14,Vendor payment,1369.47
+GL00481,2024-01-17,Public Works,Maintenance,Clean Sweep Services,D100481,INV-CLE-00481,2024-01-17,Vendor payment,6015.83
+GL00517,2024-01-19,Public Works,Supplies,Field Gear Inc,D100517,INV-FIE-00517,2024-01-19,Vendor payment,1116.88
+GL00397,2024-01-20,Libraries,Supplies,Metro Office Supply,D100397,INV-MET-00397,2024-01-20,Vendor payment,1292.86
+GL00301,2024-01-21,Parks,Maintenance,Greenway Landscaping,D100301,INV-GRE-00301,2024-01-21,Vendor payment,7003.87
+GL00277,2024-01-22,Parks,Utilities,Northside Power Co,D100277,INV-NOR-00277,2024-01-22,Vendor payment,12718.68
+GL00421,2024-01-23,Libraries,Professional Services,Data Systems LLC,D100421,INV-DAT-00421,2024-01-23,Vendor payment,6504.21
+GL00493,2024-01-24,Public Works,Equipment,Allied Tools,D100493,INV-ALL-00493,2024-01-24,Vendor payment,5595.46
+GL00409,2024-01-26,Libraries,Supplies,Bookbinders Co,D100409,INV-BOO-00409,2024-01-26,Vendor payment,1230.53
+GL00469,2024-01-26,Public Works,Maintenance,Keystone Paving,D100469,INV-KEY-00469,2024-01-26,Vendor payment,7570.04
+GL00337,2024-01-27,Parks,Supplies,Field Gear Inc,D100337,INV-FIE-00337,2024-01-27,Vendor payment,1863.38
+GL00505,2024-01-27,Public Works,Equipment,Heavy Machinery Rental,D100505,INV-HEA-00505,2024-01-27,Vendor payment,2994.09
+GL00314,2024-02-02,Parks,Maintenance,Riverside Fleet Services,D100314,INV-RIV-00314,2024-02-02,Vendor payment,4405.23
+GL00470,2024-02-02,Public Works,Maintenance,Keystone Paving,D100470,INV-KEY-00470,2024-02-02,Vendor payment,7259.52
+GL00506,2024-02-03,Public Works,Equipment,Heavy Machinery Rental,D100506,INV-HEA-00506,2024-02-03,Vendor payment,2747.61
+GL00422,2024-02-06,Libraries,Professional Services,Data Systems LLC,D100422,INV-DAT-00422,2024-02-06,Vendor payment,6596.76
+GL00386,2024-02-09,Libraries,Utilities,City Water Authority,D100386,INV-CIT-00386,2024-02-09,Vendor payment,9351.11
+GL00458,2024-02-11,Public Works,Utilities,Gas & Light Co,D100458,INV-GAS-00458,2024-02-11,Vendor payment,12294.32
+GL00494,2024-02-11,Public Works,Equipment,Allied Tools,D100494,INV-ALL-00494,2024-02-11,Vendor payment,5536.77
+GL00326,2024-02-13,Parks,Supplies,Metro Office Supply,D100326,INV-MET-00326,2024-02-13,Vendor payment,1230.19
+GL00530,2024-02-16,Public Works,Supplies,Metro Office Supply,D100530,INV-MET-00530,2024-02-16,Vendor payment,1677.28
+GL00278,2024-02-17,Parks,Utilities,Northside Power Co,D100278,INV-NOR-00278,2024-02-17,Vendor payment,12567.26
+GL00374,2024-02-17,Libraries,Utilities,Northside Power Co,D100374,INV-NOR-00374,2024-02-17,Vendor payment,10722.52
+GL00350,2024-02-18,Parks,Equipment,Riverside Fleet Services,D100350,INV-RIV-00350,2024-02-18,Vendor payment,2438.84
+GL00410,2024-02-18,Libraries,Supplies,Bookbinders Co,D100410,INV-BOO-00410,2024-02-18,Vendor payment,1337.69
+GL00482,2024-02-18,Public Works,Maintenance,Clean Sweep Services,D100482,INV-CLE-00482,2024-02-18,Vendor payment,6543.33
+GL00302,2024-02-19,Parks,Maintenance,Greenway Landscaping,D100302,INV-GRE-00302,2024-02-19,Vendor payment,7491.92
+GL00398,2024-02-19,Libraries,Supplies,Metro Office Supply,D100398,INV-MET-00398,2024-02-19,Vendor payment,1262.51
+GL00290,2024-02-21,Parks,Utilities,City Water Authority,D100290,INV-CIT-00290,2024-02-21,Vendor payment,11826.33
+GL00338,2024-02-21,Parks,Supplies,Field Gear Inc,D100338,INV-FIE-00338,2024-02-21,Vendor payment,1830.04
+GL00362,2024-02-23,Parks,Equipment,Allied Tools,D100362,INV-ALL-00362,2024-02-23,Vendor payment,5144.91
+GL00434,2024-02-24,Libraries,Maintenance,Clean Sweep Services,D100434,INV-CLE-00434,2024-02-24,Vendor payment,6789.19
+GL00518,2024-02-25,Public Works,Supplies,Field Gear Inc,D100518,INV-FIE-00518,2024-02-25,Vendor payment,1201.36
+GL00446,2024-02-26,Public Works,Utilities,Northside Power Co,D100446,INV-NOR-00446,2024-02-26,Vendor payment,8897.13
+GL00387,2024-03-01,Libraries,Utilities,City Water Authority,D100387,INV-CIT-00387,2024-03-01,Vendor payment,8980.53
+GL00291,2024-03-02,Parks,Utilities,City Water Authority,D100291,INV-CIT-00291,2024-03-02,Vendor payment,11111.91
+GL00507,2024-03-02,Public Works,Equipment,Heavy Machinery Rental,D100507,INV-HEA-00507,2024-03-02,Vendor payment,2967.25
+GL00303,2024-03-04,Parks,Maintenance,Greenway Landscaping,D100303,INV-GRE-00303,2024-03-04,Vendor payment,6976.99
+GL00339,2024-03-05,Parks,Supplies,Field Gear Inc,D100339,INV-FIE-00339,2024-03-05,Vendor payment,2020.42
+GL00363,2024-03-06,Parks,Equipment,Allied Tools,D100363,INV-ALL-00363,2024-03-06,Vendor payment,4834.56
+GL00519,2024-03-06,Public Works,Supplies,Field Gear Inc,D100519,INV-FIE-00519,2024-03-06,Vendor payment,1079.25
+GL00279,2024-03-08,Parks,Utilities,Northside Power Co,D100279,INV-NOR-00279,2024-03-08,Vendor payment,12370.78
+GL00351,2024-03-10,Parks,Equipment,Riverside Fleet Services,D100351,INV-RIV-00351,2024-03-10,Vendor payment,2394.04
+GL00375,2024-03-11,Libraries,Utilities,Northside Power Co,D100375,INV-NOR-00375,2024-03-11,Vendor payment,12022.73
+GL00495,2024-03-11,Public Works,Equipment,Allied Tools,D100495,INV-ALL-00495,2024-03-11,Vendor payment,5214.08
+GL00399,2024-03-14,Libraries,Supplies,Metro Office Supply,D100399,INV-MET-00399,2024-03-14,Vendor payment,1322.34
+GL00411,2024-03-14,Libraries,Supplies,Bookbinders Co,D100411,INV-BOO-00411,2024-03-14,Vendor payment,1231.87
+GL00435,2024-03-14,Libraries,Maintenance,Clean Sweep Services,D100435,INV-CLE-00435,2024-03-14,Vendor payment,6044.72
+GL00483,2024-03-14,Public Works,Maintenance,Clean Sweep Services,D100483,INV-CLE-00483,2024-03-14,Vendor payment,6463.68
+GL00531,2024-03-14,Public Works,Supplies,Metro Office Supply,D100531,INV-MET-00531,2024-03-14,Vendor payment,1673.97
+GL00327,2024-03-16,Parks,Supplies,Metro Office Supply,D100327,INV-MET-00327,2024-03-16,Vendor payment,1196.09
+GL00459,2024-03-19,Public Works,Utilities,Gas & Light Co,D100459,INV-GAS-00459,2024-03-19,Vendor payment,13515.52
+GL00423,2024-03-20,Libraries,Professional Services,Data Systems LLC,D100423,INV-DAT-00423,2024-03-20,Vendor payment,7147.5
+GL00447,2024-03-22,Public Works,Utilities,Northside Power Co,D100447,INV-NOR-00447,2024-03-22,Vendor payment,9183.69
+GL00315,2024-03-27,Parks,Maintenance,Riverside Fleet Services,D100315,INV-RIV-00315,2024-03-27,Vendor payment,4320.75
+GL00471,2024-03-27,Public Works,Maintenance,Keystone Paving,D100471,INV-KEY-00471,2024-03-27,Vendor payment,7141.01
+GL00424,2024-04-02,Libraries,Professional Services,Data Systems LLC,D100424,INV-DAT-00424,2024-04-02,Vendor payment,6358.09
+GL00340,2024-04-04,Parks,Supplies,Field Gear Inc,D100340,INV-FIE-00340,2024-04-04,Vendor payment,1977.71
+GL00400,2024-04-04,Libraries,Supplies,Metro Office Supply,D100400,INV-MET-00400,2024-04-04,Vendor payment,1254.23
+GL00484,2024-04-04,Public Works,Maintenance,Clean Sweep Services,D100484,INV-CLE-00484,2024-04-04,Vendor payment,6376.56
+GL00304,2024-04-05,Parks,Maintenance,Greenway Landscaping,D100304,INV-GRE-00304,2024-04-05,Vendor payment,7584.13
+GL00352,2024-04-05,Parks,Equipment,Riverside Fleet Services,D100352,INV-RIV-00352,2024-04-05,Vendor payment,2363.28
+GL00328,2024-04-07,Parks,Supplies,Metro Office Supply,D100328,INV-MET-00328,2024-04-07,Vendor payment,1230.78
+GL00532,2024-04-07,Public Works,Supplies,Metro Office Supply,D100532,INV-MET-00532,2024-04-07,Vendor payment,1498.21
+GL00388,2024-04-08,Libraries,Utilities,City Water Authority,D100388,INV-CIT-00388,2024-04-08,Vendor payment,8961.78
+GL00448,2024-04-09,Public Works,Utilities,Northside Power Co,D100448,INV-NOR-00448,2024-04-09,Vendor payment,10044.63
+GL00496,2024-04-09,Public Works,Equipment,Allied Tools,D100496,INV-ALL-00496,2024-04-09,Vendor payment,6380.66
+GL00316,2024-04-12,Parks,Maintenance,Riverside Fleet Services,D100316,INV-RIV-00316,2024-04-12,Vendor payment,4917.17
+GL00542,2024-04-12,Public Works,Equipment,Riverside Fleet Services,D100542,INV-RIV-00542,2024-04-12,Vendor payment,4261.18
+GL00520,2024-04-13,Public Works,Supplies,Field Gear Inc,D100520,INV-FIE-00520,2024-04-13,Vendor payment,1043.81
+GL00436,2024-04-15,Libraries,Maintenance,Clean Sweep Services,D100436,INV-CLE-00436,2024-04-15,Vendor payment,6602.17
+GL00460,2024-04-15,Public Works,Utilities,Gas & Light Co,D100460,INV-GAS-00460,2024-04-15,Vendor payment,13084.16
+GL00472,2024-04-15,Public Works,Maintenance,Keystone Paving,D100472,INV-KEY-00472,2024-04-15,Vendor payment,6446.61
+GL00376,2024-04-16,Libraries,Utilities,Northside Power Co,D100376,INV-NOR-00376,2024-04-16,Vendor payment,11321.49
+GL00412,2024-04-20,Libraries,Supplies,Bookbinders Co,D100412,INV-BOO-00412,2024-04-20,Vendor payment,1164.57
+GL00292,2024-04-21,Parks,Utilities,City Water Authority,D100292,INV-CIT-00292,2024-04-21,Vendor payment,11896.97
+GL00280,2024-04-24,Parks,Utilities,Northside Power Co,D100280,INV-NOR-00280,2024-04-24,Vendor payment,14093.04
+GL00364,2024-04-25,Parks,Equipment,Allied Tools,D100364,INV-ALL-00364,2024-04-25,Vendor payment,5223.84
+GL00508,2024-04-26,Public Works,Equipment,Heavy Machinery Rental,D100508,INV-HEA-00508,2024-04-26,Vendor payment,3214.45
+GL00365,2024-05-01,Parks,Equipment,Allied Tools,D100365,INV-ALL-00365,2024-05-01,Vendor payment,5159.54
+GL00413,2024-05-04,Libraries,Supplies,Bookbinders Co,D100413,INV-BOO-00413,2024-05-04,Vendor payment,1220.41
+GL00461,2024-05-04,Public Works,Utilities,Gas & Light Co,D100461,INV-GAS-00461,2024-05-04,Vendor payment,12190.16
+GL00293,2024-05-05,Parks,Utilities,City Water Authority,D100293,INV-CIT-00293,2024-05-05,Vendor payment,12561.97
+GL00317,2024-05-05,Parks,Maintenance,Riverside Fleet Services,D100317,INV-RIV-00317,2024-05-05,Vendor payment,4418.64
+GL00353,2024-05-06,Parks,Equipment,Riverside Fleet Services,D100353,INV-RIV-00353,2024-05-06,Vendor payment,2279.31
+GL00544,2024-05-06,Libraries,Supplies,Metro Office Supply,D100544,INV-MET-77310,2024-05-06,Vendor payment,26400.0
+GL00305,2024-05-07,Parks,Maintenance,Greenway Landscaping,D100305,INV-GRE-00305,2024-05-07,Vendor payment,6998.73
+GL00329,2024-05-08,Parks,Supplies,Metro Office Supply,D100329,INV-MET-00329,2024-05-08,Vendor payment,1257.87
+GL00425,2024-05-10,Libraries,Professional Services,Data Systems LLC,D100425,INV-DAT-00425,2024-05-10,Vendor payment,6775.12
+GL00509,2024-05-10,Public Works,Equipment,Heavy Machinery Rental,D100509,INV-HEA-00509,2024-05-10,Vendor payment,3203.42
+GL00341,2024-05-11,Parks,Supplies,Field Gear Inc,D100341,INV-FIE-00341,2024-05-11,Vendor payment,1927.0
+GL00389,2024-05-11,Libraries,Utilities,City Water Authority,D100389,INV-CIT-00389,2024-05-11,Vendor payment,8257.17
+GL00533,2024-05-12,Public Works,Supplies,Metro Office Supply,D100533,INV-MET-00533,2024-05-12,Vendor payment,1618.98
+GL00497,2024-05-13,Public Works,Equipment,Allied Tools,D100497,INV-ALL-00497,2024-05-13,Vendor payment,5541.48
+GL00401,2024-05-16,Libraries,Supplies,Metro Office Supply,D100401,INV-MET-00401,2024-05-16,Vendor payment,1305.5
+GL00473,2024-05-19,Public Works,Maintenance,Keystone Paving,D100473,INV-KEY-00473,2024-05-19,Vendor payment,7965.68
+GL00521,2024-05-19,Public Works,Supplies,Field Gear Inc,D100521,INV-FIE-00521,2024-05-19,Vendor payment,1033.63
+GL00377,2024-05-21,Libraries,Utilities,Northside Power Co,D100377,INV-NOR-00377,2024-05-21,Vendor payment,12370.59
+GL00437,2024-05-21,Libraries,Maintenance,Clean Sweep Services,D100437,INV-CLE-00437,2024-05-21,Vendor payment,5977.04
+GL00449,2024-05-21,Public Works,Utilities,Northside Power Co,D100449,INV-NOR-00449,2024-05-21,Vendor payment,9369.94
+GL00281,2024-05-23,Parks,Utilities,Northside Power Co,D100281,INV-NOR-00281,2024-05-23,Vendor payment,12194.03
+GL00485,2024-05-24,Public Works,Maintenance,Clean Sweep Services,D100485,INV-CLE-00485,2024-05-24,Vendor payment,6348.81
+GL00545,2024-05-27,Libraries,Supplies,Metro Office Supply,D100545,INV-MET-77310,2024-05-06,Vendor payment,26400.0
+GL00354,2024-06-01,Parks,Equipment,Riverside Fleet Services,D100354,INV-RIV-00354,2024-06-01,Vendor payment,2338.03
+GL00414,2024-06-01,Libraries,Supplies,Bookbinders Co,D100414,INV-BOO-00414,2024-06-01,Vendor payment,1293.74
+GL00438,2024-06-02,Libraries,Maintenance,Clean Sweep Services,D100438,INV-CLE-00438,2024-06-02,Vendor payment,6064.21
+GL00462,2024-06-03,Public Works,Utilities,Gas & Light Co,D100462,INV-GAS-00462,2024-06-03,Vendor payment,13925.17
+GL00474,2024-06-04,Public Works,Maintenance,Keystone Paving,D100474,INV-KEY-00474,2024-06-04,Vendor payment,7915.39
+GL00498,2024-06-04,Public Works,Equipment,Allied Tools,D100498,INV-ALL-00498,2024-06-04,Vendor payment,5745.29
+GL00486,2024-06-06,Public Works,Maintenance,Clean Sweep Services,D100486,INV-CLE-00486,2024-06-06,Vendor payment,6574.76
+GL00534,2024-06-09,Public Works,Supplies,Metro Office Supply,D100534,INV-MET-00534,2024-06-09,Vendor payment,1655.54
+GL00378,2024-06-10,Libraries,Utilities,Northside Power Co,D100378,INV-NOR-00378,2024-06-10,Vendor payment,11070.04
+GL00522,2024-06-11,Public Works,Supplies,Field Gear Inc,D100522,INV-FIE-00522,2024-06-11,Vendor payment,1121.16
+GL00306,2024-06-12,Parks,Maintenance,Greenway Landscaping,D100306,INV-GRE-00306,2024-06-12,Vendor payment,6908.67
+GL00318,2024-06-13,Parks,Maintenance,Riverside Fleet Services,D100318,INV-RIV-00318,2024-06-13,Vendor payment,4582.4
+GL00342,2024-06-14,Parks,Supplies,Field Gear Inc,D100342,INV-FIE-00342,2024-06-14,Vendor payment,1840.54
+GL00402,2024-06-15,Libraries,Supplies,Metro Office Supply,D100402,INV-MET-00402,2024-06-15,Vendor payment,1399.39
+GL00450,2024-06-16,Public Works,Utilities,Northside Power Co,D100450,INV-NOR-00450,2024-06-16,Vendor payment,9188.84
+GL00510,2024-06-17,Public Works,Equipment,Heavy Machinery Rental,D100510,INV-HEA-00510,2024-06-17,Vendor payment,2810.61
+GL00330,2024-06-18,Parks,Supplies,Metro Office Supply,D100330,INV-MET-00330,2024-06-18,Vendor payment,1253.13
+GL00366,2024-06-18,Parks,Equipment,Allied Tools,D100366,INV-ALL-00366,2024-06-18,Vendor payment,4591.24
+GL00426,2024-06-20,Libraries,Professional Services,Data Systems LLC,D100426,INV-DAT-00426,2024-06-20,Vendor payment,6969.22
+GL00282,2024-06-21,Parks,Utilities,Northside Power Co,D100282,INV-NOR-00282,2024-06-21,Vendor payment,12854.72
+GL00294,2024-06-23,Parks,Utilities,City Water Authority,D100294,INV-CIT-00294,2024-06-23,Vendor payment,11831.99
+GL00390,2024-06-24,Libraries,Utilities,City Water Authority,D100390,INV-CIT-00390,2024-06-24,Vendor payment,9080.04
+GL00295,2024-07-03,Parks,Utilities,City Water Authority,D100295,INV-CIT-00295,2024-07-03,Vendor payment,10695.83
+GL00391,2024-07-03,Libraries,Utilities,City Water Authority,D100391,INV-CIT-00391,2024-07-03,Vendor payment,8740.17
+GL00427,2024-07-03,Libraries,Professional Services,Data Systems LLC,D100427,INV-DAT-00427,2024-07-03,Vendor payment,6797.68
+GL00331,2024-07-06,Parks,Supplies,Metro Office Supply,D100331,INV-MET-00331,2024-07-06,Vendor payment,1178.17
+GL00403,2024-07-06,Libraries,Supplies,Metro Office Supply,D100403,INV-MET-00403,2024-07-06,Vendor payment,1352.69
+GL00415,2024-07-07,Libraries,Supplies,Bookbinders Co,D100415,INV-BOO-00415,2024-07-07,Vendor payment,1313.99
+GL00487,2024-07-07,Public Works,Maintenance,Clean Sweep Services,D100487,INV-CLE-00487,2024-07-07,Vendor payment,7357.71
+GL00379,2024-07-11,Libraries,Utilities,Northside Power Co,D100379,INV-NOR-00379,2024-07-11,Vendor payment,10978.65
+GL00283,2024-07-12,Parks,Utilities,Northside Power Co,D100283,INV-NOR-00283,2024-07-12,Vendor payment,12604.83
+GL00439,2024-07-12,Libraries,Maintenance,Clean Sweep Services,D100439,INV-CLE-00439,2024-07-12,Vendor payment,6187.2
+GL00451,2024-07-12,Public Works,Utilities,Northside Power Co,D100451,INV-NOR-00451,2024-07-12,Vendor payment,9261.15
+GL00535,2024-07-14,Public Works,Supplies,Metro Office Supply,D100535,INV-MET-00535,2024-07-14,Vendor payment,1507.04
+GL00343,2024-07-17,Parks,Supplies,Field Gear Inc,D100343,INV-FIE-00343,2024-07-17,Vendor payment,1920.72
+GL00463,2024-07-17,Public Works,Utilities,Gas & Light Co,D100463,INV-GAS-00463,2024-07-17,Vendor payment,13001.69
+GL00475,2024-07-21,Public Works,Maintenance,Keystone Paving,D100475,INV-KEY-00475,2024-07-21,Vendor payment,8338.77
+GL00523,2024-07-21,Public Works,Supplies,Field Gear Inc,D100523,INV-FIE-00523,2024-07-21,Vendor payment,1050.78
+GL00499,2024-07-22,Public Works,Equipment,Allied Tools,D100499,INV-ALL-00499,2024-07-22,Vendor payment,5806.19
+GL00319,2024-07-23,Parks,Maintenance,Riverside Fleet Services,D100319,INV-RIV-00319,2024-07-23,Vendor payment,5088.47
+GL00511,2024-07-25,Public Works,Equipment,Heavy Machinery Rental,D100511,INV-HEA-00511,2024-07-25,Vendor payment,3231.26
+GL00307,2024-07-26,Parks,Maintenance,Greenway Landscaping,D100307,INV-GRE-00307,2024-07-26,Vendor payment,6809.59
+GL00355,2024-07-26,Parks,Equipment,Riverside Fleet Services,D100355,INV-RIV-00355,2024-07-26,Vendor payment,2430.18
+GL00367,2024-07-26,Parks,Equipment,Allied Tools,D100367,INV-ALL-00367,2024-07-26,Vendor payment,5192.85
+GL00464,2024-08-03,Public Works,Utilities,Gas & Light Co,D100464,INV-GAS-00464,2024-08-03,Vendor payment,11128.25
+GL00368,2024-08-06,Parks,Equipment,Allied Tools,D100368,INV-ALL-00368,2024-08-06,Vendor payment,5341.94
+GL00416,2024-08-06,Libraries,Supplies,Bookbinders Co,D100416,INV-BOO-00416,2024-08-06,Vendor payment,1168.18
+GL00452,2024-08-06,Public Works,Utilities,Northside Power Co,D100452,INV-NOR-00452,2024-08-06,Vendor payment,8528.33
+GL00404,2024-08-08,Libraries,Supplies,Metro Office Supply,D100404,INV-MET-00404,2024-08-08,Vendor payment,1286.74
+GL00536,2024-08-09,Public Works,Supplies,Metro Office Supply,D100536,INV-MET-00536,2024-08-09,Vendor payment,1645.32
+GL00488,2024-08-10,Public Works,Maintenance,Clean Sweep Services,D100488,INV-CLE-00488,2024-08-10,Vendor payment,7130.1
+GL00308,2024-08-11,Parks,Maintenance,Greenway Landscaping,D100308,INV-GRE-00308,2024-08-11,Vendor payment,8188.51
+GL00320,2024-08-11,Parks,Maintenance,Riverside Fleet Services,D100320,INV-RIV-00320,2024-08-11,Vendor payment,4831.26
+GL00524,2024-08-11,Public Works,Supplies,Field Gear Inc,D100524,INV-FIE-00524,2024-08-11,Vendor payment,1088.86
+GL00356,2024-08-13,Parks,Equipment,Riverside Fleet Services,D100356,INV-RIV-00356,2024-08-13,Vendor payment,2451.25
+GL00440,2024-08-13,Libraries,Maintenance,Clean Sweep Services,D100440,INV-CLE-00440,2024-08-13,Vendor payment,5455.46
+GL00512,2024-08-13,Public Works,Equipment,Heavy Machinery Rental,D100512,INV-HEA-00512,2024-08-13,Vendor payment,2968.05
+GL00541,2024-08-14,Public Works,Maintenance,Keystone Paving,D100541,INV-KEY-RP2024,2024-08-10,Emergency repaving,118500.0
+GL00332,2024-08-15,Parks,Supplies,Metro Office Supply,D100332,INV-MET-00332,2024-08-15,Vendor payment,1257.28
+GL00428,2024-08-16,Libraries,Professional Services,Data Systems LLC,D100428,INV-DAT-00428,2024-08-16,Vendor payment,6721.75
+GL00344,2024-08-17,Parks,Supplies,Field Gear Inc,D100344,INV-FIE-00344,2024-08-17,Vendor payment,1975.8
+GL00380,2024-08-20,Libraries,Utilities,Northside Power Co,D100380,INV-NOR-00380,2024-08-20,Vendor payment,10684.31
+GL00476,2024-08-21,Public Works,Maintenance,Keystone Paving,D100476,INV-KEY-00476,2024-08-21,Vendor payment,6645.76
+GL00284,2024-08-22,Parks,Utilities,Northside Power Co,D100284,INV-NOR-00284,2024-08-22,Vendor payment,12956.77
+GL00296,2024-08-22,Parks,Utilities,City Water Authority,D100296,INV-CIT-00296,2024-08-22,Vendor payment,11114.8
+GL00392,2024-08-22,Libraries,Utilities,City Water Authority,D100392,INV-CIT-00392,2024-08-22,Vendor payment,7919.89
+GL00500,2024-08-26,Public Works,Equipment,Allied Tools,D100500,INV-ALL-00500,2024-08-26,Vendor payment,5495.93
+GL00357,2024-09-01,Parks,Equipment,Riverside Fleet Services,D100357,INV-RIV-00357,2024-09-01,Vendor payment,2437.71
+GL00285,2024-09-02,Parks,Utilities,Northside Power Co,D100285,INV-NOR-00285,2024-09-02,Vendor payment,14623.16
+GL00345,2024-09-02,Parks,Supplies,Field Gear Inc,D100345,INV-FIE-00345,2024-09-02,Vendor payment,1947.75
+GL00393,2024-09-02,Libraries,Utilities,City Water Authority,D100393,INV-CIT-00393,2024-09-02,Vendor payment,8579.12
+GL00333,2024-09-03,Parks,Supplies,Metro Office Supply,D100333,INV-MET-00333,2024-09-03,Vendor payment,1361.66
+GL00369,2024-09-04,Parks,Equipment,Allied Tools,D100369,INV-ALL-00369,2024-09-04,Vendor payment,5098.98
+GL00453,2024-09-05,Public Works,Utilities,Northside Power Co,D100453,INV-NOR-00453,2024-09-05,Vendor payment,8818.92
+GL00465,2024-09-05,Public Works,Utilities,Gas & Light Co,D100465,INV-GAS-00465,2024-09-05,Vendor payment,13057.79
+GL00537,2024-09-07,Public Works,Supplies,Metro Office Supply,D100537,INV-MET-00537,2024-09-07,Vendor payment,1520.43
+GL00309,2024-09-08,Parks,Maintenance,Greenway Landscaping,D100309,INV-GRE-00309,2024-09-08,Vendor payment,7183.91
+GL00477,2024-09-08,Public Works,Maintenance,Keystone Paving,D100477,INV-KEY-00477,2024-09-08,Vendor payment,7018.1
+GL00429,2024-09-11,Libraries,Professional Services,Data Systems LLC,D100429,INV-DAT-00429,2024-09-11,Vendor payment,6552.85
+GL00489,2024-09-11,Public Works,Maintenance,Clean Sweep Services,D100489,INV-CLE-00489,2024-09-11,Vendor payment,6871.37
+GL00525,2024-09-12,Public Works,Supplies,Field Gear Inc,D100525,INV-FIE-00525,2024-09-12,Vendor payment,970.06
+GL00543,2024-09-12,Public Works,Equipment,Riverside Fleet Services,D100543,INV-RIV-00543,2024-09-12,Vendor payment,4523.05
+GL00321,2024-09-15,Parks,Maintenance,Riverside Fleet Services,D100321,INV-RIV-00321,2024-09-15,Vendor payment,4388.4
+GL00381,2024-09-20,Libraries,Utilities,Northside Power Co,D100381,INV-NOR-00381,2024-09-20,Vendor payment,11426.84
+GL00501,2024-09-23,Public Works,Equipment,Allied Tools,D100501,INV-ALL-00501,2024-09-23,Vendor payment,5879.87
+GL00513,2024-09-23,Public Works,Equipment,Heavy Machinery Rental,D100513,INV-HEA-00513,2024-09-23,Vendor payment,3190.63
+GL00417,2024-09-24,Libraries,Supplies,Bookbinders Co,D100417,INV-BOO-00417,2024-09-24,Vendor payment,1259.31
+GL00297,2024-09-25,Parks,Utilities,City Water Authority,D100297,INV-CIT-00297,2024-09-25,Vendor payment,10641.75
+GL00405,2024-09-25,Libraries,Supplies,Metro Office Supply,D100405,INV-MET-00405,2024-09-25,Vendor payment,1324.73
+GL00441,2024-09-27,Libraries,Maintenance,Clean Sweep Services,D100441,INV-CLE-00441,2024-09-27,Vendor payment,5524.47
+GL00298,2024-10-01,Parks,Utilities,City Water Authority,D100298,INV-CIT-00298,2024-10-01,Vendor payment,11920.18
+GL00490,2024-10-01,Public Works,Maintenance,Clean Sweep Services,D100490,INV-CLE-00490,2024-10-01,Vendor payment,7182.02
+GL00538,2024-10-03,Public Works,Supplies,Metro Office Supply,D100538,INV-MET-00538,2024-10-03,Vendor payment,1607.68
+GL00370,2024-10-04,Parks,Equipment,Allied Tools,D100370,INV-ALL-00370,2024-10-04,Vendor payment,5320.47
+GL00430,2024-10-04,Libraries,Professional Services,Data Systems LLC,D100430,INV-DAT-00430,2024-10-04,Vendor payment,6778.83
+GL00454,2024-10-05,Public Works,Utilities,Northside Power Co,D100454,INV-NOR-00454,2024-10-05,Vendor payment,10925.18
+GL00358,2024-10-08,Parks,Equipment,Riverside Fleet Services,D100358,INV-RIV-00358,2024-10-08,Vendor payment,2353.99
+GL00322,2024-10-09,Parks,Maintenance,Riverside Fleet Services,D100322,INV-RIV-00322,2024-10-09,Vendor payment,4387.83
+GL00406,2024-10-09,Libraries,Supplies,Metro Office Supply,D100406,INV-MET-00406,2024-10-09,Vendor payment,1260.6
+GL00442,2024-10-09,Libraries,Maintenance,Clean Sweep Services,D100442,INV-CLE-00442,2024-10-09,Vendor payment,5753.96
+GL00478,2024-10-09,Public Works,Maintenance,Keystone Paving,D100478,INV-KEY-00478,2024-10-09,Vendor payment,7185.12
+GL00346,2024-10-10,Parks,Supplies,Field Gear Inc,D100346,INV-FIE-00346,2024-10-10,Vendor payment,1956.13
+GL00418,2024-10-13,Libraries,Supplies,Bookbinders Co,D100418,INV-BOO-00418,2024-10-13,Vendor payment,1126.38
+GL00502,2024-10-13,Public Works,Equipment,Allied Tools,D100502,INV-ALL-00502,2024-10-13,Vendor payment,5605.54
+GL00526,2024-10-13,Public Works,Supplies,Field Gear Inc,D100526,INV-FIE-00526,2024-10-13,Vendor payment,1084.98
+GL00514,2024-10-19,Public Works,Equipment,Heavy Machinery Rental,D100514,INV-HEA-00514,2024-10-19,Vendor payment,2727.07
+GL00394,2024-10-22,Libraries,Utilities,City Water Authority,D100394,INV-CIT-00394,2024-10-22,Vendor payment,8326.02
+GL00286,2024-10-23,Parks,Utilities,Northside Power Co,D100286,INV-NOR-00286,2024-10-23,Vendor payment,13679.51
+GL00382,2024-10-23,Libraries,Utilities,Northside Power Co,D100382,INV-NOR-00382,2024-10-23,Vendor payment,11212.82
+GL00310,2024-10-25,Parks,Maintenance,Greenway Landscaping,D100310,INV-GRE-00310,2024-10-25,Vendor payment,7309.66
+GL00466,2024-10-25,Public Works,Utilities,Gas & Light Co,D100466,INV-GAS-00466,2024-10-25,Vendor payment,12899.09
+GL00334,2024-10-26,Parks,Supplies,Metro Office Supply,D100334,INV-MET-00334,2024-10-26,Vendor payment,1249.88
+GL00443,2024-11-01,Libraries,Maintenance,Clean Sweep Services,D100443,INV-CLE-00443,2024-11-01,Vendor payment,5970.98
+GL00347,2024-11-02,Parks,Supplies,Field Gear Inc,D100347,INV-FIE-00347,2024-11-02,Vendor payment,1797.45
+GL00503,2024-11-06,Public Works,Equipment,Allied Tools,D100503,INV-ALL-00503,2024-11-06,Vendor payment,6108.49
+GL00335,2024-11-07,Parks,Supplies,Metro Office Supply,D100335,INV-MET-00335,2024-11-07,Vendor payment,1203.57
+GL00395,2024-11-07,Libraries,Utilities,City Water Authority,D100395,INV-CIT-00395,2024-11-07,Vendor payment,7659.42
+GL00299,2024-11-08,Parks,Utilities,City Water Authority,D100299,INV-CIT-00299,2024-11-08,Vendor payment,12673.43
+GL00311,2024-11-09,Parks,Maintenance,Greenway Landscaping,D100311,INV-GRE-00311,2024-11-09,Vendor payment,7393.92
+GL00539,2024-11-09,Public Works,Supplies,Metro Office Supply,D100539,INV-MET-00539,2024-11-09,Vendor payment,1626.27
+GL00419,2024-11-11,Libraries,Supplies,Bookbinders Co,D100419,INV-BOO-00419,2024-11-11,Vendor payment,1313.45
+GL00287,2024-11-12,Parks,Utilities,Northside Power Co,D100287,INV-NOR-00287,2024-11-12,Vendor payment,13184.89
+GL00359,2024-11-13,Parks,Equipment,Riverside Fleet Services,D100359,INV-RIV-00359,2024-11-13,Vendor payment,2498.29
+GL00323,2024-11-14,Parks,Maintenance,Riverside Fleet Services,D100323,INV-RIV-00323,2024-11-14,Vendor payment,4601.52
+GL00479,2024-11-14,Public Works,Maintenance,Keystone Paving,D100479,INV-KEY-00479,2024-11-14,Vendor payment,7440.25
+GL00383,2024-11-15,Libraries,Utilities,Northside Power Co,D100383,INV-NOR-00383,2024-11-15,Vendor payment,11824.0
+GL00455,2024-11-16,Public Works,Utilities,Northside Power Co,D100455,INV-NOR-00455,2024-11-16,Vendor payment,9939.06
+GL00467,2024-11-19,Public Works,Utilities,Gas & Light Co,D100467,INV-GAS-00467,2024-11-19,Vendor payment,13092.9
+GL00407,2024-11-20,Libraries,Supplies,Metro Office Supply,D100407,INV-MET-00407,2024-11-20,Vendor payment,1334.25
+GL00527,2024-11-20,Public Works,Supplies,Field Gear Inc,D100527,INV-FIE-00527,2024-11-20,Vendor payment,1115.89
+GL00491,2024-11-21,Public Works,Maintenance,Clean Sweep Services,D100491,INV-CLE-00491,2024-11-21,Vendor payment,6564.32
+GL00431,2024-11-22,Libraries,Professional Services,Data Systems LLC,D100431,INV-DAT-00431,2024-11-22,Vendor payment,7070.47
+GL00371,2024-11-24,Parks,Equipment,Allied Tools,D100371,INV-ALL-00371,2024-11-24,Vendor payment,4983.7
+GL00515,2024-11-25,Public Works,Equipment,Heavy Machinery Rental,D100515,INV-HEA-00515,2024-11-25,Vendor payment,3021.13
+GL00324,2024-12-02,Parks,Maintenance,Riverside Fleet Services,D100324,INV-RIV-00324,2024-12-02,Vendor payment,4414.41
+GL00384,2024-12-03,Libraries,Utilities,Northside Power Co,D100384,INV-NOR-00384,2024-12-03,Vendor payment,11101.49
+GL00456,2024-12-04,Public Works,Utilities,Northside Power Co,D100456,INV-NOR-00456,2024-12-04,Vendor payment,9794.8
+GL00528,2024-12-04,Public Works,Supplies,Field Gear Inc,D100528,INV-FIE-00528,2024-12-04,Vendor payment,1134.44
+GL00444,2024-12-05,Libraries,Maintenance,Clean Sweep Services,D100444,INV-CLE-00444,2024-12-05,Vendor payment,6249.74
+GL00468,2024-12-06,Public Works,Utilities,Gas & Light Co,D100468,INV-GAS-00468,2024-12-06,Vendor payment,11355.4
+GL00336,2024-12-07,Parks,Supplies,Metro Office Supply,D100336,INV-MET-00336,2024-12-07,Vendor payment,1215.08
+GL00492,2024-12-07,Public Works,Maintenance,Clean Sweep Services,D100492,INV-CLE-00492,2024-12-07,Vendor payment,6472.37
+GL00396,2024-12-08,Libraries,Utilities,City Water Authority,D100396,INV-CIT-00396,2024-12-08,Vendor payment,9254.19
+GL00420,2024-12-08,Libraries,Supplies,Bookbinders Co,D100420,INV-BOO-00420,2024-12-08,Vendor payment,1271.17
+GL00540,2024-12-09,Public Works,Supplies,Metro Office Supply,D100540,INV-MET-00540,2024-12-09,Vendor payment,1644.11
+GL00288,2024-12-11,Parks,Utilities,Northside Power Co,D100288,INV-NOR-00288,2024-12-11,Vendor payment,13845.62
+GL00348,2024-12-14,Parks,Supplies,Field Gear Inc,D100348,INV-FIE-00348,2024-12-14,Vendor payment,1914.16
+GL00300,2024-12-16,Parks,Utilities,City Water Authority,D100300,INV-CIT-00300,2024-12-16,Vendor payment,11110.43
+GL00360,2024-12-17,Parks,Equipment,Riverside Fleet Services,D100360,INV-RIV-00360,2024-12-17,Vendor payment,2484.55
+GL00504,2024-12-19,Public Works,Equipment,Allied Tools,D100504,INV-ALL-00504,2024-12-19,Vendor payment,5592.37
+GL00432,2024-12-22,Libraries,Professional Services,Data Systems LLC,D100432,INV-DAT-00432,2024-12-22,Vendor payment,6518.38
+GL00516,2024-12-22,Public Works,Equipment,Heavy Machinery Rental,D100516,INV-HEA-00516,2024-12-22,Vendor payment,2971.03
+GL00372,2024-12-23,Parks,Equipment,Allied Tools,D100372,INV-ALL-00372,2024-12-23,Vendor payment,5143.02
+GL00312,2024-12-24,Parks,Maintenance,Greenway Landscaping,D100312,INV-GRE-00312,2024-12-24,Vendor payment,8211.64
+GL00408,2024-12-24,Libraries,Supplies,Metro Office Supply,D100408,INV-MET-00408,2024-12-24,Vendor payment,1251.62
+GL00480,2024-12-24,Public Works,Maintenance,Keystone Paving,D100480,INV-KEY-00480,2024-12-24,Vendor payment,7558.51

@@ -1,0 +1,25 @@
+department,fiscal_year,gl_account,budget
+Libraries,2023,Maintenance,75100.0
+Libraries,2023,Professional Services,148500.0
+Libraries,2023,Supplies,30200.0
+Libraries,2023,Utilities,248800.0
+Libraries,2024,Maintenance,74900.0
+Libraries,2024,Professional Services,150000.0
+Libraries,2024,Supplies,57500.0
+Libraries,2024,Utilities,247700.0
+Parks,2023,Equipment,91500.0
+Parks,2023,Maintenance,146000.0
+Parks,2023,Supplies,39700.0
+Parks,2023,Utilities,268700.0
+Parks,2024,Equipment,91200.0
+Parks,2024,Maintenance,148000.0
+Parks,2024,Supplies,39300.0
+Parks,2024,Utilities,273300.0
+Public Works,2023,Equipment,108600.0
+Public Works,2023,Maintenance,172700.0
+Public Works,2023,Supplies,33600.0
+Public Works,2023,Utilities,268700.0
+Public Works,2024,Equipment,106600.0
+Public Works,2024,Maintenance,174800.0
+Public Works,2024,Supplies,33900.0
+Public Works,2024,Utilities,272000.0
