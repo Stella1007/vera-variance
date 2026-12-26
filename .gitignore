@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+# data, models and outputs of the experiments
+/data/
+/models/
+/results/
+/cache/
+*.gguf
+# example outputs
+examples/*.json
+examples/*.md
+!examples/README.md

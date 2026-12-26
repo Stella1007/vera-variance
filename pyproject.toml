@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vera-variance"
+dynamic = ["version"]
+description = "Verifiable, evidence-grounded financial variance analysis with large language models"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["variance analysis", "budget", "accounting", "audit", "LLM", "RAG", "verification", "explainability"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business :: Financial :: Accounting",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = ["numpy>=1.26", "pandas>=2.1"]
+
+[project.optional-dependencies]
+llama = ["llama-cpp-python>=0.2.90"]
+parquet = ["pyarrow>=14"]
+baselines = ["rank-bm25>=0.2.2", "scikit-learn>=1.3", "lightgbm>=4.0", "clingo>=5.6"]
+experiments = ["vera-variance[llama,parquet,baselines]", "openpyxl>=3.1", "matplotlib>=3.8"]
+dev = ["pytest>=7", "pytest-cov>=4", "ruff>=0.4"]
+all = ["vera-variance[experiments,dev]"]
+
+[project.scripts]
+vera = "vera.cli:main"
+
+
+[tool.setuptools.dynamic]
+version = { attr = "vera._version.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+vera = ["data/*.csv", "py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = ["slow: needs the public datasets (run with -m slow)"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+extend-exclude = ["experiments"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+ignore = ["E501", "E701", "E702", "E731", "E741", "I001"]

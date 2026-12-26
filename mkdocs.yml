@@ -1,0 +1,19 @@
+site_name: VERA
+site_description: Verifiable, evidence-grounded financial variance analysis with LLMs
+theme:
+  name: material
+nav:
+  - Home: index.md
+  - Getting started: getting-started.md
+  - Concepts: concepts.md
+  - Using your own ledger: custom-ledgers.md
+  - LLM backends: llm-backends.md
+  - Command line: cli.md
+  - Extending: extending.md
+  - Benchmark and baselines: benchmark.md
+  - API reference: api.md
+  - Reproducing the paper: reproducibility.md
+markdown_extensions:
+  - tables
+  - admonition
+  - pymdownx.superfences
